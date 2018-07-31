@@ -1,6 +1,9 @@
 ## Landing Page
 1. User lands, sees graphic
 2. scrolls to see high level explainer
+   1. basically finding shapes in clouds / randomly generated content
+   2. human-centric mining
+   3. maybe use slides from here: https://github.com/clovers-network/clovers-dapp/blob/master/README.md
 3. newsletter sign up
 4. detailed explaination
 
